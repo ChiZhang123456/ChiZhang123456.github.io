@@ -5,42 +5,70 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Chi Zhang, Research Scientist at Boston University Center for Space Physics. Space plasma physics, Martian ion escape, and planetary magnetospheres.">
   <title>Chi Zhang</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body class="home-page">
-  <header class="site-header" aria-label="Primary navigation">
-    <a class="brand" href="#home">Chi Zhang</a>
-    <nav>
+<body class="index-page">
+  <header>
+    <a class="brand" href="#home" aria-label="Chi Zhang home">CZ<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#home">About</a>
       <a href="#role">Research</a>
+      <a href="#featured">Highlights</a>
       <a href="#cv">CV</a>
       <a href="publications.html">Publications</a>
     </nav>
+    <button id="theme" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+    </button>
   </header>
 
   <main id="top" class="horizontal-deck">
     <section id="home" class="hero" aria-labelledby="page-title">
-      <div class="hero-media" aria-hidden="true">
-        <img src="assets/aurora-sweden.jpg" alt="">
-      </div>
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <p class="eyebrow">Research Scientist | Boston University</p>
-        <h1 id="page-title">Chi Zhang</h1>
-        <p class="hero-copy">
-          I study solar wind interaction with planets, planetary space environments, electromagnetic field structures, and plasma dynamics in magnetospheres and induced magnetospheres.
-        </p>
-        <p class="hero-email"><a href="mailto:zc199508@bu.edu">zc199508@bu.edu</a></p>
-        <div class="hero-actions" aria-label="Profile links">
+      <div class="profile">
+        <aside>
+          <img src="assets/portrait-library.jpg" alt="Chi Zhang in a library">
+          <a class="email" href="mailto:zc199508@bu.edu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg>
+            zc199508@bu.edu
+          </a>
+        </aside>
+        <div>
+          <h1 id="page-title">Chi Zhang <span lang="zh">张驰</span></h1>
+          <p class="position">Research Scientist</p>
+          <p>Center for Space Physics, <strong>Boston University</strong></p>
+          <p class="bio">I study solar wind interaction with planets, planetary space environments, electromagnetic field structures, and plasma dynamics in magnetospheres and induced magnetospheres.</p>
+          <div class="links">
           <a class="button primary" href="https://www.researchgate.net/profile/Chi-Zhang-248?ev=hdr_xprf">ResearchGate</a>
           <a class="button secondary" href="https://scholar.google.com/citations?user=lSBqPlkAAAAJ&hl=zh-CN">Google Scholar</a>
           <a class="button secondary" href="https://orcid.org/0000-0001-9154-596X">ORCID</a>
-          <a class="button secondary" href="publications.html">Publications</a>
+          </div>
         </div>
       </div>
-      <a class="page-arrow next" href="#role" aria-label="Next section">›</a>
+      <svg class="orbits" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <radialGradient id="mars" cx=".3" cy=".2" r=".85">
+            <stop stop-color="#ffcc9d"/><stop offset=".58" stop-color="#e87b52"/><stop offset="1" stop-color="#983d2d"/>
+          </radialGradient>
+          <path id="orbit" d="M-100 30 Q380 300 1050 94 T1600 40"/>
+        </defs>
+        <use href="#orbit" transform="rotate(-5.1 890 134)"/>
+        <use href="#orbit" transform="rotate(-4.25 890 134)"/>
+        <use href="#orbit" transform="rotate(-3.4 890 134)"/>
+        <use href="#orbit" transform="rotate(-2.55 890 134)"/>
+        <use href="#orbit" transform="rotate(-1.7 890 134)"/>
+        <use href="#orbit" transform="rotate(-0.85 890 134)"/>
+        <use href="#orbit" transform="rotate(0.0 890 134)"/>
+        <use href="#orbit" transform="rotate(0.85 890 134)"/>
+        <use href="#orbit" transform="rotate(1.7 890 134)"/>
+        <use href="#orbit" transform="rotate(2.55 890 134)"/>
+        <use href="#orbit" transform="rotate(3.4 890 134)"/>
+        <use href="#orbit" transform="rotate(4.25 890 134)"/>
+        <use href="#orbit" transform="rotate(5.1 890 134)"/>
+        <circle cx="1110" cy="76" r="37" fill="url(#mars)" stroke="none"/>
+        <ellipse cx="1110" cy="76" rx="78" ry="17" transform="rotate(-19 1110 76)"/>
+        <circle cx="1042" cy="91" r="4" fill="currentColor"/>
+      </svg>
     </section>
 
     <section id="role" class="intro-band" aria-label="Profile overview">
@@ -52,11 +80,8 @@
             I am a Research Scientist at the Center for Space Physics, Boston University. My work primarily uses in-situ spacecraft data, especially NASA's MAVEN measurements, to characterize the Martian space environment, solar-wind-driven plasma dynamics, and ion acceleration and escape.
           </p>
         </div>
-        <img class="role-photo" src="assets/portrait-library.jpg" alt="Chi Zhang in a library">
+        <img class="role-photo" src="assets/aurora-sweden.jpg" alt="Aurora in Sweden">
         <aside class="profile-card" aria-label="Quick facts">
-          <p>
-            My work primarily uses in-situ spacecraft data, especially NASA's MAVEN measurements, to characterize the Martian space environment, solar-wind-driven plasma dynamics, and ion acceleration and escape.
-          </p>
           <dl>
             <div>
               <dt>Institution</dt>
@@ -94,8 +119,6 @@
           </div>
         </aside>
       </div>
-      <a class="page-arrow prev" href="#home" aria-label="Previous section">‹</a>
-      <a class="page-arrow next" href="#featured" aria-label="Next section">›</a>
     </section>
 
     <section id="featured" class="section featured-section" aria-labelledby="featured-title">
@@ -170,8 +193,6 @@
           </article>
         </div>
       </div>
-      <a class="page-arrow prev" href="#role" aria-label="Previous section">‹</a>
-      <a class="page-arrow next" href="#cv" aria-label="Next section">›</a>
     </section>
 
     <section id="cv" class="section cv-section">
@@ -253,14 +274,14 @@
           </section>
         </div>
       </div>
-      <a class="page-arrow prev" href="#featured" aria-label="Previous section">‹</a>
     </section>
 
   </main>
 
-  <footer>
-    <p>Chi Zhang | Center for Space Physics, Boston University</p>
-    <p>Last updated May 2026</p>
-  </footer>
+  <nav class="pager" aria-label="Slide navigation">
+    <a class="prev" href="#home" aria-label="Previous section">←</a>
+    <span class="dots"></span>
+    <a class="next" href="#role" aria-label="Next section">→</a>
+  </nav>
 </body>
 </html>

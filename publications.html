@@ -4,26 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Full publication list for Chi Zhang, Research Scientist at Boston University.">
-  <title>Chi Zhang</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <title>Publications | Chi Zhang</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body class="publication-page">
-  <header class="site-header solid" aria-label="Primary navigation">
-    <a class="brand" href="index.html">Chi Zhang</a>
-    <nav>
+<body class="publications-page">
+  <header>
+    <a class="brand" href="index.html#home" aria-label="Chi Zhang home">CZ<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="index.html#home">About</a>
       <a href="index.html#role">Research</a>
+      <a href="index.html#featured">Highlights</a>
       <a href="index.html#cv">CV</a>
-      <a href="publications.html">Publications</a>
+      <a href="publications.html" aria-current="page">Publications</a>
     </nav>
+    <button id="theme" aria-label="Dark mode" aria-pressed="false" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+    </button>
   </header>
 
   <main>
     <section class="publication-hero">
       <div class="container">
-        <p class="eyebrow">Publications</p>
+        <p class="eyebrow">Chi Zhang</p>
         <h1>Full Publication List</h1>
         <div class="hero-actions">
           <a class="button primary" href="index.html">Back to Homepage</a>
@@ -36,11 +39,19 @@
     <section class="section publication-band">
       <div class="container publication-page-layout">
         <aside class="publication-note">
-          <p class="section-kicker">Record</p>
           <h2>41 Articles</h2>
+          <nav aria-label="Publication years">
+            <a href="#y2026">2026</a>
+            <a href="#y2025">2025</a>
+            <a href="#y2024">2024</a>
+            <a href="#y2023">2023</a>
+            <a href="#y2022">2022</a>
+            <a href="#y2021">2021</a>
+            <a href="#y2020">2020</a>
+          </nav>
         </aside>
         <ol class="publication-detail-list">
-          <li>
+          <li id="y2026">
             <p class="pub-meta">2026 | Geophysical Research Letters</p>
             <h3>Spatial Distribution of Return Flows Occurrence in the Venusian Magnetotail and Its Dependence on Upstream Conditions</h3>
             <p class="authors">Shei-House, E., Gao, J., Dong, C., Futaana, Y., Zhang, C., Wang, X., &amp; Li, X.</p>
@@ -130,7 +141,7 @@
             <p class="authors">Withers, P., Pickett, N. B., Benna, M., Chamberlin, P. C., Dong, C., England, S. L., Gao, J., Gray, C., Gupta, S., Lee, C. O., Stone, S. W., Xu, S., Zhang, C., Jakosky, B. M., & Curry, S. M.</p>
             <a href="https://doi.org/10.1029/2025JA034306">https://doi.org/10.1029/2025JA034306</a>
           </li>
-          <li>
+          <li id="y2025">
             <p class="pub-meta">2025 | Journal of Geophysical Research: Space Physics</p>
             <h3>Revisiting Mars' Induced Magnetic Field and Clock Angle Departures Under Real-Time Upstream Solar Wind Conditions</h3>
             <p class="authors">Cheng, Z., Zhang, C*., Dong, C., Zhou, H., Gao, J., Tadlock, A., Li, X., & Wang, L.</p>
@@ -190,7 +201,7 @@
             <p class="authors">Zhang, C., Dong, C., Zhou, H., Deca, J., Xu, S., Harada, Y., Curry, S. M., Mitchell, D. L., Liu, Z.-Y., Qin, J., & Mazelle, C.</p>
             <a href="https://doi.org/10.1029/2024GL113030">https://doi.org/10.1029/2024GL113030</a>
           </li>
-          <li>
+          <li id="y2024">
             <p class="pub-meta">2024 | Nature Communications</p>
             <h3>Two distinct current systems in the ionosphere of Mars</h3>
             <p class="authors">Gao, J., Li, S., Mittelholz, A., Rong, Z., Persson, M., Shi, Z., Lu, H., Zhang, C., Wang, X., Dong, C., Klinger, L., Cui, J., Wei, Y., & Pan, Y.</p>
@@ -214,7 +225,7 @@
             <p class="authors">Zhang, C., Rong, Z., Li, X., et al.</p>
             <a href="https://doi.org/10.1029/2023GL107190">https://doi.org/10.1029/2023GL107190</a>
           </li>
-          <li>
+          <li id="y2023">
             <p class="pub-meta">2023 | Nature Communications</p>
             <h3>Detection of magnetospheric ion drift patterns at Mars</h3>
             <p class="authors">Zhang, C., Nilsson, H., Ebihara, Y., et al.</p>
@@ -238,7 +249,7 @@
             <p class="authors">Li, X. Z., Rong, Z. J., Fränz, M., & Zhang, C.</p>
             <a href="https://doi.org/10.1029/2022GL102630">https://doi.org/10.1029/2022GL102630</a>
           </li>
-          <li>
+          <li id="y2022">
             <p class="pub-meta">2022 | Geophysical Research Letters</p>
             <h3>Mars-Ward Ion Flows in the Martian Magnetotail: Mars Express Observations</h3>
             <p class="authors">Zhang, C., Futaana, Y., Nilsson, H., Rong, Z., Persson, M., Klinger, L., Wang, X., Wieser, G. S., Barabash, S., Dong, C., Holmström, M., Soobiah, Y., & Wei, Y.</p>
@@ -250,7 +261,7 @@
             <p class="authors">Zhang, C., Rong, Z., Klinger, L., Nilsson, H., Shi, Z., He, F., Gao, J., Li, X., Futaana, Y., Ramstad, R., Wang, X., Holmström, M., Barabash, S., Fan, K., & Wei, Y.</p>
             <a href="https://doi.org/10.1029/2022JE007334">https://doi.org/10.1029/2022JE007334</a>
           </li>
-          <li>
+          <li id="y2021">
             <p class="pub-meta">2021 | The Astrophysical Journal Letters</p>
             <h3>MAVEN Observations of Periodic Low-altitude Plasma Clouds at Mars</h3>
             <p class="authors">Zhang, C., Rong, Z., Nilsson, H., Klinger, L., Xu, S., Futaana, Y., Wei, Y., Zhong, J., Fränz, M., Li, K., Zhang, H., Fan, K., Wang, L., Holmström, M., Ge, Y., & Cui, J.</p>
@@ -268,7 +279,7 @@
             <p class="authors">Shen, C., Zhang, C., Rong, Z., Pu, Z., Dunlop, M. W., Escoubet, C. P., Russell, C. T., Zeng, G., Ren, N., Burch, J. L., & Zhou, Y.</p>
             <a href="https://doi.org/10.1029/2020JA028846">https://doi.org/10.1029/2020JA028846</a>
           </li>
-          <li>
+          <li id="y2020">
             <p class="pub-meta">2020 | Geophysical Research Letters</p>
             <h3>The Flapping Motion of Mercury's Magnetotail Current Sheet: MESSENGER Observations</h3>
             <p class="authors">Zhang, C., Rong, Z. J., Gao, J. W., Zhong, J., Chai, L. H., Wei, Y., Shen, C., & Wan, W. X.</p>
