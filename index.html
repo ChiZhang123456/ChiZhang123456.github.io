@@ -5,17 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Chi Zhang, Research Scientist at Boston University Center for Space Physics. Space plasma physics, Martian ion escape, and planetary magnetospheres.">
   <title>Chi Zhang</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=orbit2">
+  <script src="site.js?v=orbit2" defer></script>
 </head>
 <body class="index-page">
+  <div class="space" aria-hidden="true"><canvas width="480" height="480"></canvas></div>
+  <div class="progress" aria-hidden="true"></div>
   <header>
     <a class="brand" href="#home" aria-label="Chi Zhang home">CZ<span>.</span></a>
     <nav aria-label="Main">
       <a href="#home">About</a>
-      <a href="#role">Research</a>
-      <a href="#featured">Highlights</a>
-      <a href="#cv">CV</a>
+      <a href="#featured">Research</a>
+      <a href="#cv">Experience</a>
       <a href="publications.html">Publications</a>
     </nav>
     <button id="theme" aria-label="Dark mode" aria-pressed="false" hidden>
@@ -23,7 +24,7 @@
     </button>
   </header>
 
-  <main id="top" class="horizontal-deck">
+  <main id="top">
     <section id="home" class="hero" aria-labelledby="page-title">
       <div class="profile">
         <aside>
@@ -35,9 +36,9 @@
         </aside>
         <div>
           <h1 id="page-title">Chi Zhang <span lang="zh">张驰</span></h1>
-          <p class="position">Research Scientist</p>
-          <p>Center for Space Physics, <strong>Boston University</strong></p>
-          <p class="bio">I study solar wind interaction with planets, planetary space environments, electromagnetic field structures, and plasma dynamics in magnetospheres and induced magnetospheres.</p>
+          <p id="role">I am a Research Scientist at the Center for Space Physics at <strong>Boston University</strong>.</p>
+          <p>I study how the solar wind interacts with Mars. I use measurements from <strong>MAVEN</strong> and <strong>Tianwen-1</strong> to investigate how magnetic fields shape the motion of ions and how ions escape from the Martian atmosphere.</p>
+          <p>My research also explores energy transfer in planetary magnetospheres and magnetic reconnection in the solar wind.</p>
           <div class="links">
           <a class="button primary" href="https://www.researchgate.net/profile/Chi-Zhang-248?ev=hdr_xprf">ResearchGate</a>
           <a class="button secondary" href="https://scholar.google.com/citations?user=lSBqPlkAAAAJ&hl=zh-CN">Google Scholar</a>
@@ -45,99 +46,24 @@
           </div>
         </div>
       </div>
-      <svg class="orbits" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-          <radialGradient id="mars" cx=".3" cy=".2" r=".85">
-            <stop stop-color="#ffcc9d"/><stop offset=".58" stop-color="#e87b52"/><stop offset="1" stop-color="#983d2d"/>
-          </radialGradient>
-          <path id="orbit" d="M-100 30 Q380 300 1050 94 T1600 40"/>
-        </defs>
-        <use href="#orbit" transform="rotate(-5.1 890 134)"/>
-        <use href="#orbit" transform="rotate(-4.25 890 134)"/>
-        <use href="#orbit" transform="rotate(-3.4 890 134)"/>
-        <use href="#orbit" transform="rotate(-2.55 890 134)"/>
-        <use href="#orbit" transform="rotate(-1.7 890 134)"/>
-        <use href="#orbit" transform="rotate(-0.85 890 134)"/>
-        <use href="#orbit" transform="rotate(0.0 890 134)"/>
-        <use href="#orbit" transform="rotate(0.85 890 134)"/>
-        <use href="#orbit" transform="rotate(1.7 890 134)"/>
-        <use href="#orbit" transform="rotate(2.55 890 134)"/>
-        <use href="#orbit" transform="rotate(3.4 890 134)"/>
-        <use href="#orbit" transform="rotate(4.25 890 134)"/>
-        <use href="#orbit" transform="rotate(5.1 890 134)"/>
-        <circle cx="1110" cy="76" r="37" fill="url(#mars)" stroke="none"/>
-        <ellipse cx="1110" cy="76" rx="78" ry="17" transform="rotate(-19 1110 76)"/>
-        <circle cx="1042" cy="91" r="4" fill="currentColor"/>
-      </svg>
-    </section>
-
-    <section id="role" class="intro-band" aria-label="Profile overview">
-      <div class="container intro-grid">
-        <div class="intro-copy">
-          <p class="section-kicker">Current Role</p>
-          <h2>Research Scientist</h2>
-          <p>
-            I am a Research Scientist at the Center for Space Physics, Boston University. My work primarily uses in-situ spacecraft data, especially NASA's MAVEN measurements, to characterize the Martian space environment, solar-wind-driven plasma dynamics, and ion acceleration and escape.
-          </p>
-        </div>
-        <img class="role-photo" src="assets/aurora-sweden.jpg" alt="Aurora in Sweden">
-        <aside class="profile-card" aria-label="Quick facts">
-          <dl>
-            <div>
-              <dt>Institution</dt>
-              <dd>Boston University, Center for Space Physics</dd>
-            </div>
-            <div>
-              <dt>Research Areas</dt>
-              <dd>Ion escape, magnetospheric physics, Mars, space plasma</dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:zc199508@bu.edu">zc199508@bu.edu</a></dd>
-            </div>
-            <div>
-              <dt>ORCID</dt>
-              <dd><a href="https://orcid.org/0000-0001-9154-596X">0000-0001-9154-596X</a></dd>
-            </div>
-          </dl>
-          <div class="role-focus" aria-label="Research focus">
-            <p class="role-focus-title">Research Focus</p>
-            <ul>
-              <li>
-                <strong>Planetary space environments</strong>
-                <span>Electromagnetic fields, plasma environments, and planetary plasma dynamics.</span>
-              </li>
-              <li>
-                <strong>Solar wind-planet interaction</strong>
-                <span>Mass and energy transfer and conversion in solar wind-planet coupling.</span>
-              </li>
-              <li>
-                <strong>Atmospheric escape</strong>
-                <span>Solar wind and EUV-driven ion escape and long-term atmospheric evolution.</span>
-              </li>
-            </ul>
-          </div>
-        </aside>
-      </div>
     </section>
 
     <section id="featured" class="section featured-section" aria-labelledby="featured-title">
       <div class="container">
         <div class="section-heading featured-heading">
           <div>
-            <p class="section-kicker">Featured Work</p>
-            <h2 id="featured-title">Research Highlights</h2>
+            <h2 id="featured-title">Selected Research</h2>
           </div>
-          <a class="button dark" href="publications.html">View Full Publications</a>
+          <a class="button dark" href="publications.html">All publications ↗</a>
         </div>
         <div class="featured-grid">
           <article>
             <img class="featured-card-media" src="assets/paper-khi-ion-escape.png" alt="Kelvin-Helmholtz-instability-driven atmospheric ion escape at Mars">
             <div class="featured-copy">
               <p class="year">Science Advances | 2026</p>
-              <h3>Simultaneous Mars-orbit observations reveal Kelvin-Helmholtz-instability-driven bulk atmospheric ion escape</h3>
+              <h3><a href="https://doi.org/10.1126/sciadv.aed9072">Simultaneous Mars-orbit observations reveal Kelvin-Helmholtz-instability-driven bulk atmospheric ion escape</a></h3>
               <p class="doi"><a href="https://doi.org/10.1126/sciadv.aed9072">DOI: 10.1126/sciadv.aed9072</a></p>
-              <a class="article-link" href="https://doi.org/10.1126/sciadv.aed9072">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Dong, C., Poh, G., Halekas, J., Ma, X., et al.</p>
               <p class="featured-note">Simultaneous orbital observations show that Kelvin-Helmholtz instability can drive bulk atmospheric ion escape from Mars.</p>
             </div>
           </article>
@@ -145,9 +71,9 @@
             <img src="assets/paper-ion-drift.jpg" alt="Conceptual illustration of ion drift patterns at Mars">
             <div class="featured-copy">
               <p class="year">Nature Communications | 2023</p>
-              <h3>Detection of magnetospheric ion drift patterns at Mars</h3>
+              <h3><a href="https://www.nature.com/articles/s41467-023-42630-7">Detection of magnetospheric ion drift patterns at Mars</a></h3>
               <p class="doi"><a href="https://doi.org/10.1038/s41467-023-42630-7">DOI: 10.1038/s41467-023-42630-7</a></p>
-              <a class="article-link" href="https://www.nature.com/articles/s41467-023-42630-7">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Nilsson, H., Ebihara, Y., et al.</p>
               <p class="featured-note">First discovery that solar wind ions can be trapped within Martian crustal magnetic fields and form drift dispersion patterns.</p>
             </div>
           </article>
@@ -155,9 +81,9 @@
             <img class="featured-card-media" src="assets/paper-anomalous-ion-escape.jpg" alt="MAVEN and Tianwen-1 observations of anomalous ion escape at Mars">
             <div class="featured-copy">
               <p class="year">Nature Communications | 2025</p>
-              <h3>Anomalous Transient Enhancement of Planetary Ion Escape at Mars</h3>
+              <h3><a href="https://www.nature.com/articles/s41467-025-58351-y">Anomalous Transient Enhancement of Planetary Ion Escape at Mars</a></h3>
               <p class="doi"><a href="https://doi.org/10.1038/s41467-025-58351-y">DOI: 10.1038/s41467-025-58351-y</a></p>
-              <a class="article-link" href="https://www.nature.com/articles/s41467-025-58351-y">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Dong, C., Zhou, H., et al.</p>
               <p class="featured-note">Multi-spacecraft observations reveal bursty, unusually strong ion escape at Mars under relatively steady and weak solar wind conditions.</p>
             </div>
           </article>
@@ -165,9 +91,9 @@
             <img class="featured-card-media" src="assets/paper-global-energy.jpg" alt="Global energy transport and conversion in the solar wind-Mars interaction">
             <div class="featured-copy">
               <p class="year">JGR: Planets | 2025</p>
-              <h3>Global Energy Transport and Conversion in the Solar Wind-Mars Interaction</h3>
+              <h3><a href="https://doi.org/10.1029/2025JE009295">Global Energy Transport and Conversion in the Solar Wind-Mars Interaction</a></h3>
               <p class="doi"><a href="https://doi.org/10.1029/2025JE009295">DOI: 10.1029/2025JE009295</a></p>
-              <a class="article-link" href="https://doi.org/10.1029/2025JE009295">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Dong, C., Zhou, H., et al.</p>
               <p class="featured-note">Constructs global MAVEN-based maps of electromagnetic energy transport and conversion throughout the Martian space environment.</p>
             </div>
           </article>
@@ -175,9 +101,9 @@
             <img class="featured-card-media" src="assets/paper-3d-magnetic-field.jpg" alt="Three-dimensional induced magnetic field configuration around Mars">
             <div class="featured-copy">
               <p class="year">JGR: Planets | 2022</p>
-              <h3>Three-Dimensional Configuration of Induced Magnetic Fields Around Mars</h3>
+              <h3><a href="https://doi.org/10.1029/2022JE007334">Three-Dimensional Configuration of Induced Magnetic Fields Around Mars</a></h3>
               <p class="doi"><a href="https://doi.org/10.1029/2022JE007334">DOI: 10.1029/2022JE007334</a></p>
-              <a class="article-link" href="https://doi.org/10.1029/2022JE007334">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Rong, Z., Klinger, L., et al.</p>
               <p class="featured-note">Provides a three-dimensional observational picture of how the interplanetary magnetic field drapes, piles up, and forms the Martian induced magnetosphere.</p>
             </div>
           </article>
@@ -185,9 +111,9 @@
             <img class="featured-card-media" src="assets/paper-ulf-wave.png" alt="Illustration of ULF waves reforming the Martian bow shock">
             <div class="featured-copy">
               <p class="year">AGU Advances | 2025</p>
-              <h3>Role of ULF Waves in Reforming the Martian Bow Shock</h3>
+              <h3><a href="https://doi.org/10.1029/2025AV001654">Role of ULF Waves in Reforming the Martian Bow Shock</a></h3>
               <p class="doi"><a href="https://doi.org/10.1029/2025AV001654">DOI: 10.1029/2025AV001654</a></p>
-              <a class="article-link" href="https://doi.org/10.1029/2025AV001654">Read the article</a>
+              <p class="authors"><strong>Zhang, C.</strong>, Dong, C., Liu, T. Z., et al.</p>
               <p class="featured-note">Shows that proton cyclotron waves can drive Martian bow shock reformation, making upstream ULF-wave-driven shock restructuring less dependent on shock geometry.</p>
             </div>
           </article>
@@ -198,8 +124,7 @@
     <section id="cv" class="section cv-section">
       <div class="container cv-layout">
         <div class="section-heading">
-          <p class="section-kicker">CV</p>
-          <h2>Education, Positions, and Service</h2>
+          <h2>Experience</h2>
         </div>
         <div class="cv-columns">
           <section aria-labelledby="education-title">
@@ -278,10 +203,9 @@
 
   </main>
 
-  <nav class="pager" aria-label="Slide navigation">
-    <a class="prev" href="#home" aria-label="Previous section">←</a>
-    <span class="dots"></span>
-    <a class="next" href="#role" aria-label="Next section">→</a>
-  </nav>
+  <footer>
+    <p>Chi Zhang · Boston University</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
 </body>
 </html>
